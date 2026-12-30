@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>هدية صغيرة لكِ 💜</title>
+<style>
+:root{--purple:#76539d;--deep:#493064;--cream:#fff8ec;--gold:#e9d6a5}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;padding:30px 18px;background:radial-gradient(ellipse at 50% 0%,#fffaf0 0,transparent 48%),linear-gradient(145deg,#e9ddf6,#fff7e9 58%,#d8c6ed);font-family:Georgia,"Trebuchet MS",Arial,sans-serif;color:var(--deep);display:flex;justify-content:center;align-items:center}
+main{width:min(680px,100%);text-align:center}
+.sparkles{color:#a58ac3;letter-spacing:10px;font-size:22px}
+h1{font-size:clamp(28px,6vw,43px);font-weight:600;margin:15px 0 8px;color:#563b78}
+.intro{font-family:Arial,sans-serif;color:#806d91;line-height:1.9;margin:0}
+.gift-stage{height:260px;display:grid;place-items:center;margin:12px auto 0;perspective:700px}
+.gift{position:relative;width:190px;height:190px;border:0;background:none;cursor:pointer;filter:drop-shadow(0 18px 17px #4b32652c);transition:transform .25s}
+.gift:hover{transform:translateY(-4px)}
+.base{position:absolute;left:24px;bottom:16px;width:142px;height:108px;border-radius:8px 8px 15px 15px;background:linear-gradient(100deg,#684787,#9576b5 48%,#684787);border:1px solid #61447f;box-shadow:inset 8px 0 13px #ffffff18,inset -8px 0 13px #2d164522}
+.base:before{content:"";position:absolute;left:56px;top:0;width:28px;height:100%;background:linear-gradient(90deg,#f8e9c6,#e7d19c,#f8e9c6)}
+.lid{position:absolute;z-index:3;left:15px;top:52px;width:160px;height:32px;border-radius:7px;background:linear-gradient(100deg,#8b6aaa,#b39acb 50%,#80609f);border:1px solid #684a88;box-shadow:0 5px 8px #38234b24;transform-origin:20px 28px;transition:transform .85s cubic-bezier(.2,.8,.2,1)}
+.lid:after{content:"";position:absolute;left:64px;top:0;width:28px;height:100%;background:linear-gradient(90deg,#f8e9c6,#e7d19c,#f8e9c6)}
+.ribbon-front{position:absolute;z-index:2;left:80px;bottom:16px;width:28px;height:108px;background:linear-gradient(90deg,#f8e9c6,#e7d19c,#f8e9c6);pointer-events:none}
+.bow-svg{position:absolute;z-index:5;left:35px;top:0;width:120px;height:72px;overflow:visible;pointer-events:none;filter:drop-shadow(0 3px 2px #3c29431f)}
+.gift.open .lid{transform:translate(-7px,-48px) rotate(-24deg)}
+.gift.open .bow-svg{transform:translate(-8px,-44px) rotate(-18deg);transition:transform .85s}
+
+.open-btn{border:0;border-radius:28px;padding:14px 30px;background:linear-gradient(120deg,#79579f,#5e407f);color:white;font-size:16px;box-shadow:0 8px 20px #65478338;cursor:pointer}
+.open-btn:active{transform:scale(.98)}
+.gifts{display:none;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:30px auto 18px;animation:appear .7s ease}
+.gifts.show{display:grid}
+.card{background:#fffaf1;border:1px solid #dfd0e9;border-radius:20px;padding:23px 12px;text-decoration:none;color:#563b78;box-shadow:0 9px 24px #50356b16;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 13px 26px #50356b22}
+.emoji{display:block;font-size:34px;margin-bottom:9px}
+.card strong{font-family:Arial,sans-serif;font-size:17px}
+.card small{display:block;margin-top:8px;color:#927fa2;font-family:Arial,sans-serif;font-size:13px}
+.music-area{display:none;margin:22px auto 0;max-width:420px;animation:appear .7s ease}
+.music-area.show{display:block}
+.music-title{font-family:Arial,sans-serif;color:#71558d;margin:0 0 10px}
+.player{position:relative;width:100%;aspect-ratio:16/9;border-radius:16px;overflow:hidden;box-shadow:0 8px 24px #50356b22;background:#241b30}
+.player iframe{width:100%;height:100%;border:0}
+.end-note{margin:25px 0 0;color:#8b789d;font-size:14px}
+@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:430px){.gifts{gap:10px}.card{padding:18px 8px}.gift-stage{height:240px}}
+</style>
+</head>
+<body>
+<main>
+ <div class="sparkles">✦　✧　💜　✧　✦</div>
+ <h1>في هدية صغيرة إلكِ</h1>
+ <p class="intro">افتحيها واكتشفي المفاجآت وحدة ورا الثانية…<br>كلها معمولة بمحبة إلكِ.</p>
+ <div class="gift-stage">
+  <button class="gift" id="gift" aria-label="افتحي الهدية" onclick="openGift()">
+   <span class="base"></span><span class="ribbon-front"></span><span class="lid"></span><svg class="bow-svg" viewBox="0 0 150 88" aria-hidden="true">
+    <path d="M75 43 C55 8 18 3 12 23 C4 49 40 58 75 45 C44 69 27 82 43 84 C58 86 72 63 75 47Z" fill="#f5e6c2" stroke="#d5bd8d" stroke-width="3"/>
+    <path d="M75 43 C95 8 132 3 138 23 C146 49 110 58 75 45 C106 69 123 82 107 84 C92 86 78 63 75 47Z" fill="#f5e6c2" stroke="#d5bd8d" stroke-width="3"/>
+    <path d="M75 44 L58 86 L72 80 L77 88 L91 47Z" fill="#e8d2a4" stroke="#d5bd8d" stroke-width="2"/>
+    <path d="M75 44 L92 86 L79 80 L73 88 L59 47Z" fill="#fff0cd" stroke="#d5bd8d" stroke-width="2"/>
+    <rect x="63" y="32" width="24" height="25" rx="8" fill="#f8ebcc" stroke="#d5bd8d" stroke-width="3"/>
+    <path d="M24 23 Q40 15 59 37 M126 23 Q110 15 91 37" fill="none" stroke="#fff9e9" stroke-width="4" stroke-linecap="round" opacity=".85"/>
+   </svg>
+  </button>
+ </div>
+ <button class="open-btn" id="openBtn" onclick="openGift()">افتحي هديتكِ 🎁</button>
+ <section class="gifts" id="gifts">
+  <a class="card" href="https://www.bubbbly.com/banh-mi/NONWQxBRZFOs" target="_blank" rel="noopener"><span class="emoji">🥐</span><strong>فطوركِ</strong><small>بداية حلوة ليومك</small></a>
+  <a class="card" href="https://anudigital.shop/gift/zz7bdyxnd9" target="_blank" rel="noopener"><span class="emoji">💐</span><strong>باقة ورد</strong><small>لأنكِ بتستاهلي الورد</small></a>
+  <a class="card" href="https://sherryuser.github.io/cake-blow/" target="_blank" rel="noopener"><span class="emoji">🎂</span><strong>كعكتكِ</strong><small>لا تنسي تطفي الشمعة</small></a>
+  <a class="card" href="https://www.bubbbly.com/peel-off-card/2xSSy8Jy3QPm" target="_blank" rel="noopener"><span class="emoji">💌</span><strong>كرت المعايدة</strong><small>رسالة صغيرة من القلب</small></a>
+ </section>
+ <section class="music-area" id="musicArea">
+  <p class="music-title">موسيقى عيد الميلاد 🎶</p>
+  <div class="player">
+   <iframe src="https://www.youtube-nocookie.com/embed/vhVBWw6rId0?rel=0" title="Birthday music" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  </div>
+ </section>
+ <p class="end-note">كل عام وإنتِ بخير، وأيامك كلها فرح وحب 💜</p>
+</main>
+<script>
+function openGift(){
+ const gift=document.getElementById('gift');
+ if(gift.classList.contains('open'))return;
+ gift.classList.add('open');
+ document.getElementById('gifts').classList.add('show');
+ document.getElementById('musicArea').classList.add('show');
+ document.getElementById('openBtn').style.display='none';
+ setTimeout(()=>document.getElementById('gifts').scrollIntoView({behavior:'smooth',block:'nearest'}),450);
+}
+</script>
+</body>
+</html>
